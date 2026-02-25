@@ -8,6 +8,29 @@
     <title>IMC Calculator</title>
 </head>
 <body>
-   
+   <div class="main-container">
+    <section class="info-section">
+        <h1 class="info-text">IMC Calculator.</h1>
+        <div id="data-section">
+            <form id="calculator-imc">
+                <div class="form-control">
+                    <label for="number">Digite seu peso em KG...</label>
+                    <input type="number" name="peso" id="peso" placeholder="Ex: 70,5">
+                </div>
+
+                <div class="form-control">
+                    <label for="number">Digite sua altura em metros...</label>
+                    <input type="number" name="altura" id="altura" placeholder="Ex: 1,80">
+                </div>
+                <input type="submit" value="calcular">
+            </form>
+            <div id="data-table">
+                <h2> O seu índice de massa corporal é:</h2>
+                <samp>22,86</samp>
+            </div>
+
+        </div>
+    </section>
+   </div>
 </body>
 </html>
